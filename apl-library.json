@@ -1,20 +1,20 @@
 {
-  "name": "oic",
-  "package": "oic",
-  "version": "1.0.0",
-  "title": "مكتبة oic — مكتبة oic للغة APL للغة APL",
-  "description": "مكتبة oic للغة APL. كلمات عربية للغة APL تلف حزمة oic.",
-  "entry": "oic_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "oic"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "oic"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-oic"
+ "name": "oic",
+ "package": "oic",
+ "version": "1.0.0",
+ "title": "مكتبة oic للغة APL",
+ "description": "مكتبة oic للغة APL. كلمات عربية للغة APL تلف حزمة oic.",
+ "entry": "oic_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "oic"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "oic"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-oic"
 }
