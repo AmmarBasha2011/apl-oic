@@ -3,7 +3,7 @@
  "package": "oic",
  "version": "1.0.0",
  "title": "مكتبة oic للغة APL",
- "description": "مكتبة oic للغة APL. كلمات عربية للغة APL تلف حزمة oic.",
+ "description": "مصادقة OAuth2 وOpenID Connect بأسماء عربية: العملاء وتدفّق الأجهزة.",
  "entry": "oic_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
